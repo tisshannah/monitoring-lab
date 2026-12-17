@@ -8,17 +8,5 @@ Prometheus собирает метрики виртуальной машины, 
 
 
 
-\## Структура проекта
 
-
-
-docker-compose.yml
-
-prometheus/prometheus.yml            # цели сбора метрик
-
-grafana/provisioning/datasources/    # источник данных Prometheus
-
-grafana/provisioning/dashboards/     # провайдер дашбордов
-
-grafana/dashboards/                  # JSON дашборда (Node Exporter Full, id 1860)
 
