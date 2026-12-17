@@ -1,4 +1,4 @@
-\# Monitoring Lab: Prometheus\&Grafana
+
 
 Prometheus собирает метрики виртуальной машины, Grafana их визуализирует. Всё разворачивается через Docker Compose.
 
